@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aurum Jewels - Timeless elegance and handcrafted luxury jewelry. Explore our exclusive collection of rings, necklaces, and more.">
+    <title>AURUM JEWELS | Timeless Elegance & Crafted Perfection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #C5A059;
+            --gold-light: #D4B785;
+            --beige: #F9F7F2;
+            --black: #1A1A1A;
+            --white: #FFFFFF;
+            --gray: #757575;
+            --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --serif: 'Playfair Display', serif;
+            --sans: 'Inter', sans-serif;
+            --max-width: 1200px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--sans);
+            color: var(--black);
+            line-height: 1.6;
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .logo {
+            font-family: var(--serif);
+            font-weight: 400;
+            letter-spacing: 1px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-padding {
+            padding: 8rem 0;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background-color: var(--black);
+            color: var(--white);
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            font-weight: 600;
+            border: 1px solid var(--black);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--black);
+        }
+
+        .btn-gold {
+            background-color: var(--gold);
+            border-color: var(--gold);
+        }
+
+        .btn-gold:hover {
+            background-color: var(--black);
+            border-color: var(--black);
+            color: var(--white);
+        }
+
+        /* --- Header --- */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 1.5rem 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+            transition: var(--transition);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 4px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+        }
+
+        .nav-links a {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 400;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('jewelry_hero_main_1776852928608.png') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* --- Signature Series --- */
+        .signature-series {
+            background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url('jewelry_collection_showcase_1776852982381.png') no-repeat center center/cover;
+            background-attachment: fixed;
+        }
+
+        .signature-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 4rem;
+        }
+
+        .signature-text {
+            flex: 1;
+        }
+
+        .signature-img {
+            flex: 1.2;
+            height: 500px;
+            object-fit: cover;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+        }
+
+        /* --- Featured Collections --- */
+        .collections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .collection-card {
+            position: relative;
+            height: 450px;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .collection-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .collection-card:hover .collection-img {
+            transform: scale(1.05);
+        }
+
+        .collection-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 2rem;
+            background: linear-gradient(transparent, rgba(0,0,0,0.7));
+            color: var(--white);
+            transition: var(--transition);
+        }
+
+        .collection-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .collection-card span {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 1px solid var(--white);
+            padding-bottom: 2px;
+        }
+
+        /* --- About Section --- */
+        .about {
+            background-color: var(--beige);
+        }
+
+        .about-flex {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+            flex-wrap: wrap;
+        }
+
+        .about-content {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 2px;
+            box-shadow: 20px 20px 0 var(--gold);
+        }
+
+        .section-tag {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        .about h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about p {
+            margin-bottom: 2rem;
+            color: var(--gray);
+        }
+
+        /* --- Product Highlights --- */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .product-card {
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .product-img-container {
+            position: relative;
+            aspect-ratio: 1/1.2;
+            overflow: hidden;
+            margin-bottom: 1.5rem;
+            background-color: #f5f5f5;
+        }
+
+        .product-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .product-card:hover .product-img {
+            transform: scale(1.1);
+        }
+
+        .product-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-price {
+            color: var(--gold);
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        /* --- Why Choose Us --- */
+        .features {
+            background-color: var(--black);
+            color: var(--white);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+        }
+
+        .feature-item {
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+
+        .feature-item h3 {
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+        }
+
+        .feature-item p {
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        /* --- Testimonials --- */
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .testimonial-card {
+            padding: 3rem;
+            background-color: var(--beige);
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '“';
+            position: absolute;
+            top: 1rem;
+            left: 2rem;
+            font-size: 5rem;
+            font-family: var(--serif);
+            color: var(--gold);
+            opacity: 0.3;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+        }
+
+        /* --- FAQ --- */
+        .faq-container {
+            max-width: 800px;
+            margin: 4rem auto 0;
+        }
+
+        details {
+            border-bottom: 1px solid #eee;
+            padding: 1.5rem 0;
+        }
+
+        summary {
+            font-family: var(--serif);
+            font-size: 1.2rem;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        summary::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--gold);
+        }
+
+        details[open] summary::after {
+            content: '-';
+        }
+
+        .faq-content {
+            padding-top: 1rem;
+            color: var(--gray);
+            font-size: 0.95rem;
+        }
+
+        /* --- Contact --- */
+        .contact-flex {
+            display: flex;
+            gap: 4rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .contact-form {
+            flex: 1.5;
+            min-width: 300px;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid #ddd;
+            font-family: var(--sans);
+            outline: none;
+            transition: var(--transition);
+        }
+
+        input:focus, textarea:focus {
+            border-color: var(--gold);
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--black);
+            color: var(--white);
+            padding: 6rem 0 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+
+        .footer-logo h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            letter-spacing: 4px;
+        }
+
+        .footer-tagline {
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .footer-links h4 {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 1.5rem;
+            color: var(--gold);
+        }
+
+        .footer-links ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links a {
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid #333;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #555;
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            .section-padding {
+                padding: 5rem 0;
+            }
+            .nav-links {
+                display: none; /* In a real site, add a hamburger menu. Keeping it minimal for HTML/CSS only requirement. */
+            }
+            .about h2 {
+                font-size: 2rem;
+            }
+            .about-flex {
+                gap: 2rem;
+            }
+            .about-image img {
+                box-shadow: 10px 10px 0 var(--gold);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">AURUM</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#collections">Collections</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="header-icons">
+                    <!-- Placeholder for Search/Cart Icons (Text based for CSS only) -->
+                    <span style="font-size: 0.8rem; letter-spacing: 2px; font-weight: 600; color: var(--gold);">BAG (0)</span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Timeless Elegance, Crafted to Perfection</h1>
+            <p>Discover our exclusive collection of masterfully crafted jewelry for every milestone.</p>
+            <a href="#collections" class="btn btn-gold">Explore Collection</a>
+        </div>
+    </section>
+
+    <section id="collections" class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">Curated</span>
+                <h2>Our Collections</h2>
+            </div>
+            <div class="collections-grid">
+                <div class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&q=80&w=800" alt="Rings" class="collection-img">
+                    <div class="collection-overlay">
+                        <h3>The Ring Series</h3>
+                        <span>Shop Now</span>
+                    </div>
+                </div>
+                <div class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&q=80&w=800" alt="Necklaces" class="collection-img">
+                    <div class="collection-overlay">
+                        <h3>Graceful Necks</h3>
+                        <span>Shop Now</span>
+                    </div>
+                </div>
+                <div class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&q=80&w=800" alt="Bracelets" class="collection-img">
+                    <div class="collection-overlay">
+                        <h3>Artisan Bracelets</h3>
+                        <span>Shop Now</span>
+                    </div>
+                </div>
+                <div class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&q=80&w=800" alt="Earrings" class="collection-img">
+                    <div class="collection-overlay">
+                        <h3>Ethereal Drops</h3>
+                        <span>Shop Now</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding about">
+        <div class="container">
+            <div class="about-flex">
+                <div class="about-image">
+                    <img src="jewelry_craftsmanship_about_1776852966680.png" alt="Craftsmanship">
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">Our Heritage</span>
+                    <h2>A Legacy of Fine Artistry</h2>
+                    <p>For over three generations, Aurum Jewels has been at the forefront of luxury jewelry design. Our pieces are more than just accessories; they are stories of heritage, precision, and the pursuit of beauty.</p>
+                    <p>Every diamond is hand-selected, and every setting is meticulously crafted by our master artisans in our private atelier. We believe in jewelry that transcends trends, designed to be passed down through lifetimes.</p>
+                    <a href="#" class="btn">Read Our Story</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding signature-series">
+        <div class="container">
+            <div class="signature-content">
+                <div class="signature-text">
+                    <span class="section-tag">Exclusive</span>
+                    <h2>The Signature Series</h2>
+                    <p>Experience the pinnacle of our design philosophy. A curated selection of one-of-a-kind pieces that embody the spirit of modern luxury while honoring classical forms.</p>
+                    <p>Each piece in the Signature Series is numbered and accompanied by a digital certificate of authenticity, ensuring its place as a unique investment in beauty.</p>
+                    <a href="#" class="btn btn-gold">Explore the Series</a>
+                </div>
+                <img src="jewelry_collection_showcase_1776852982381.png" alt="Signature Collection" class="signature-img">
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">Handpicked</span>
+                <h2>Seasonal Highlights</h2>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="https://images.unsplash.com/photo-1603561591411-071c4f723918?auto=format&fit=crop&q=80&w=800" alt="Diamond Ring" class="product-img">
+                    </div>
+                    <h3>Solitaire Diamond Ring</h3>
+                    <p class="product-price">$4,250</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&q=80&w=800" alt="Gold Necklace" class="product-img">
+                    </div>
+                    <h3>Infinity Gold Chain</h3>
+                    <p class="product-price">$1,800</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="https://images.unsplash.com/photo-1598560912015-f53859664560?auto=format&fit=crop&q=80&w=800" alt="Pearl Earrings" class="product-img">
+                    </div>
+                    <h3>Midnight Pearl Drops</h3>
+                    <p class="product-price">$950</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&q=80&w=800" alt="Sapphire Bracelet" class="product-img">
+                    </div>
+                    <h3>Sapphire Dream Cuff</h3>
+                    <p class="product-price">$3,100</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&q=80&w=800" alt="Emerald Pendant" class="product-img">
+                    </div>
+                    <h3>Emerald Halo Pendant</h3>
+                    <p class="product-price">$2,600</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="https://images.unsplash.com/photo-1588444839799-eb00f490465d?auto=format&fit=crop&q=80&w=800" alt="Diamond Studs" class="product-img">
+                    </div>
+                    <h3>Eternal Diamond Studs</h3>
+                    <p class="product-price">$1,200</p>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 4rem;">
+                <a href="#" class="btn btn-gold">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <span class="feature-icon">✧</span>
+                    <h3>Certified Quality</h3>
+                    <p>Every piece is GIA certified and rigorously inspected for the highest standards.</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">⚒</span>
+                    <h3>Handcrafted</h3>
+                    <p>Designed and finished by hand by our master jewelers with centuries-old techniques.</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">🛡</span>
+                    <h3>Lifetime Warranty</h3>
+                    <p>We stand by our craft. Enjoy complimentary cleaning and maintenance for life.</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">❀</span>
+                    <h3>Ethical Sourcing</h3>
+                    <p>Conflict-free diamonds and sustainably sourced precious metals only.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">Voices</span>
+                <h2>Client Testimonials</h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"The attention to detail at Aurum is unparalleled. The engagement ring we designed together exceeded every expectation. Truly a masterpiece."</p>
+                    <p class="testimonial-author">— Victoria Sterling</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"I've been a collector of fine jewelry for years, and Aurum's craftsmanship is among the best I've seen globally. Their service is as premium as their pieces."</p>
+                    <p class="testimonial-author">— Julian Davenport</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"A brand that understands the emotional value of jewelry. The custom pendant they made for my mother is now our most cherished family heirloom."</p>
+                    <p class="testimonial-author">— Eleanor Vance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="background-color: var(--beige);">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">Assistance</span>
+                <h2>Common Inquiries</h2>
+            </div>
+            <div class="faq-container">
+                <details>
+                    <summary>What is your shipping policy?</summary>
+                    <div class="faq-content">
+                        We offer complimentary, fully insured overnight shipping on all orders over $5,000. All packages require a signature upon delivery to ensure security.
+                    </div>
+                </details>
+                <details>
+                    <summary>Can I customize an existing design?</summary>
+                    <div class="faq-content">
+                        Yes, we specialize in bespoke modifications. Most of our signature collection can be customized with different stones, metals, or engravings to suit your preference.
+                    </div>
+                </details>
+                <details>
+                    <summary>How do I find my ring size?</summary>
+                    <div class="faq-content">
+                        We recommend visiting an Aurum boutique for a professional fitting. Alternatively, we can ship a complimentary ring sizer to your home before you place your order.
+                    </div>
+                </details>
+                <details>
+                    <summary>Are your diamonds conflict-free?</summary>
+                    <div class="faq-content">
+                        Absolutely. We strictly adhere to the Kimberley Process and only work with suppliers who provide full transparency and ethical guarantees for every stone.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="contact-flex">
+                <div class="contact-info">
+                    <span class="section-tag">Contact</span>
+                    <h2>Get in Touch</h2>
+                    <p>Whether you have a question about a collection or wish to begin a bespoke journey, our consultants are here to assist you.</p>
+                    <div style="margin-top: 2rem;">
+                        <p><strong>Boutique:</strong> 123 Luxury Lane, Mayfair, London</p>
+                        <p><strong>Phone:</strong> +44 20 7946 0000</p>
+                        <p><strong>Email:</strong> concierge@aurumjewels.com</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form action="#">
+                        <div class="form-group">
+                            <input type="text" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h2>AURUM</h2>
+                    <p class="footer-tagline">Crafting eternal beauty since 1924. Excellence in every facet.</p>
+                    <div class="social-links">
+                        <a href="#">IG</a>
+                        <a href="#">FB</a>
+                        <a href="#">PN</a>
+                        <a href="#">TW</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Collections</h4>
+                    <ul>
+                        <li><a href="#">Bridal & Engagement</a></li>
+                        <li><a href="#">High Jewelry</a></li>
+                        <li><a href="#">The Gold Series</a></li>
+                        <li><a href="#">Gifts</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Bespoke Design</a></li>
+                        <li><a href="#">Jewelry Repair</a></li>
+                        <li><a href="#">Valuations</a></li>
+                        <li><a href="#">Private Viewing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Store Locator</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2024 AURUM JEWELS. All Rights Reserved. Privacy Policy | Terms of Service
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
